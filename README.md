@@ -61,10 +61,10 @@ python run_all.py --data-path "path/to/ml-1m"
 
 If the path is given in more than one way, the order of priority is:
 
-the --data-path argument,
-the DATA_PATH environment variable,
-the DATA_PATH entry in the .env file,
-the data/ folder of the project, if it contains the three .dat files.
+1. the --data-path argument,
+2. the DATA_PATH environment variable,
+3. the DATA_PATH entry in the .env file,
+4. the data/ folder of the project, if it contains the three .dat files.
 
 No source code needs to be edited to run the project on another computer.
 
