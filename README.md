@@ -12,9 +12,58 @@ The whole project, Parts 1 to 3, is reproduced with a single command: run_all.py
 ---------------------------------------------------------------------------
 Python 3.11 or newer is required. All experiments were run with the following package versions:
 
-Package	Version
-numpy	2.3.5
-pandas	2.2.3
-scipy	1.17.0
-scikit-learn	1.8.0
-matplotlib	3.10.8
+| Package       | Version       |
+| ------------- | ------------- |
+| numpy         | 2.3.5         |
+| pandas        | 2.2.3         |
+| scipy         | 1.17.0        |
+| sci-kit learn | 1.8.0         |
+| matplotlib    | 3.10.8        |
+
+
+**3. Installation**
+---------------------------------------------------------------------------
+Create a virtual environmet and install the dependencies from requirement.txt:
+
+```
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**4. Dataset Configuration**
+---------------------------------------------------------------------------
+The project uses the MovieLens 1M dataset provided by GroupLens. Download and extract MovieLens 1M before running the experiments:
+
+Dataset page: https://grouplens.org/datasets/movielens/1m/
+Direct download: https://files.grouplens.org/datasets/movielens/ml-1m.zip
+
+The extracted dataset directory must contain:
+- ratings.dat
+- movies.dat
+- users.dat
+
+**4.1 Configure the dataset path**
+Create a .env file in the project root directory, not inside src. Add the following variable:
+
+DATA_PATH="path/to/ml-1m"
+
+Replace the example path with the actual location of the extracted dataset. For example, on Windows:
+
+DATA_PATH="C:/Users/YourName/Datasets/ml-1m"
+
+The dataset path can also be configured using the DATA_PATH environment variable. The main experiment script additionally supports an explicit dataset path:
+
+```
+python run_all.py --data-path "path/to/ml-1m"
+```
+
+If the path is given in more than one way, the order of priority is:
+
+the --data-path argument,
+the DATA_PATH environment variable,
+the DATA_PATH entry in the .env file,
+the data/ folder of the project, if it contains the three .dat files.
+
+No source code needs to be edited to run the project on another computer.
+
