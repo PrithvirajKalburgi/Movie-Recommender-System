@@ -1,4 +1,4 @@
-** 1. Project Overview **
+**1. Project Overview**
 ---------------------------------------------------------------------------
 This repository contains the implementation and evaluation of recommendation algorithms using the MovieLens 1M dataset.
 
