@@ -36,6 +36,7 @@ pip install -r requirements.txt
 The project uses the MovieLens 1M dataset provided by GroupLens. Download and extract MovieLens 1M before running the experiments:
 
 Dataset page: https://grouplens.org/datasets/movielens/1m/
+
 Direct download: https://files.grouplens.org/datasets/movielens/ml-1m.zip
 
 The extracted dataset directory must contain:
