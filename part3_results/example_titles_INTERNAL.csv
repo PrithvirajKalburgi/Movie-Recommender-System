@@ -1,0 +1,61 @@
+UserID,Model,Rank,MovieID,Title,Genres
+1,Item-kNN baseline,1,2858,American Beauty (1999),Comedy|Drama
+1,Item-kNN baseline,2,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War
+1,Item-kNN baseline,3,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+1,Item-kNN baseline,4,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+1,Item-kNN baseline,5,480,Jurassic Park (1993),Action|Adventure|Sci-Fi
+1,Item-kNN baseline,6,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+1,Item-kNN baseline,7,2028,Saving Private Ryan (1998),Action|Drama|War
+1,Item-kNN baseline,8,1270,Back to the Future (1985),Comedy|Sci-Fi
+1,Item-kNN baseline,9,2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller
+1,Item-kNN baseline,10,593,"Silence of the Lambs, The (1991)",Drama|Thriller
+1,MMR (lambda=0.50),1,2858,American Beauty (1999),Comedy|Drama
+1,MMR (lambda=0.50),2,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+1,MMR (lambda=0.50),3,2762,"Sixth Sense, The (1999)",Thriller
+1,MMR (lambda=0.50),4,2028,Saving Private Ryan (1998),Action|Drama|War
+1,MMR (lambda=0.50),5,1270,Back to the Future (1985),Comedy|Sci-Fi
+1,MMR (lambda=0.50),6,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+1,MMR (lambda=0.50),7,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+1,MMR (lambda=0.50),8,2396,Shakespeare in Love (1998),Comedy|Romance
+1,MMR (lambda=0.50),9,608,Fargo (1996),Crime|Drama|Thriller
+1,MMR (lambda=0.50),10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War
+2,Item-kNN baseline,1,2858,American Beauty (1999),Comedy|Drama
+2,Item-kNN baseline,2,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War
+2,Item-kNN baseline,3,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+2,Item-kNN baseline,4,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+2,Item-kNN baseline,5,480,Jurassic Park (1993),Action|Adventure|Sci-Fi
+2,Item-kNN baseline,6,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+2,Item-kNN baseline,7,2028,Saving Private Ryan (1998),Action|Drama|War
+2,Item-kNN baseline,8,1270,Back to the Future (1985),Comedy|Sci-Fi
+2,Item-kNN baseline,9,2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller
+2,Item-kNN baseline,10,593,"Silence of the Lambs, The (1991)",Drama|Thriller
+2,MMR (lambda=0.50),1,2858,American Beauty (1999),Comedy|Drama
+2,MMR (lambda=0.50),2,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+2,MMR (lambda=0.50),3,2762,"Sixth Sense, The (1999)",Thriller
+2,MMR (lambda=0.50),4,2028,Saving Private Ryan (1998),Action|Drama|War
+2,MMR (lambda=0.50),5,1270,Back to the Future (1985),Comedy|Sci-Fi
+2,MMR (lambda=0.50),6,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+2,MMR (lambda=0.50),7,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+2,MMR (lambda=0.50),8,2396,Shakespeare in Love (1998),Comedy|Romance
+2,MMR (lambda=0.50),9,608,Fargo (1996),Crime|Drama|Thriller
+2,MMR (lambda=0.50),10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War
+3,Item-kNN baseline,1,2858,American Beauty (1999),Comedy|Drama
+3,Item-kNN baseline,2,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War
+3,Item-kNN baseline,3,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+3,Item-kNN baseline,4,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+3,Item-kNN baseline,5,480,Jurassic Park (1993),Action|Adventure|Sci-Fi
+3,Item-kNN baseline,6,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+3,Item-kNN baseline,7,2028,Saving Private Ryan (1998),Action|Drama|War
+3,Item-kNN baseline,8,1270,Back to the Future (1985),Comedy|Sci-Fi
+3,Item-kNN baseline,9,2571,"Matrix, The (1999)",Action|Sci-Fi|Thriller
+3,Item-kNN baseline,10,593,"Silence of the Lambs, The (1991)",Drama|Thriller
+3,MMR (lambda=0.50),1,2858,American Beauty (1999),Comedy|Drama
+3,MMR (lambda=0.50),2,260,Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Fantasy|Sci-Fi
+3,MMR (lambda=0.50),3,2762,"Sixth Sense, The (1999)",Thriller
+3,MMR (lambda=0.50),4,2028,Saving Private Ryan (1998),Action|Drama|War
+3,MMR (lambda=0.50),5,1270,Back to the Future (1985),Comedy|Sci-Fi
+3,MMR (lambda=0.50),6,1210,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Romance|Sci-Fi|War
+3,MMR (lambda=0.50),7,589,Terminator 2: Judgment Day (1991),Action|Sci-Fi|Thriller
+3,MMR (lambda=0.50),8,2396,Shakespeare in Love (1998),Comedy|Romance
+3,MMR (lambda=0.50),9,608,Fargo (1996),Crime|Drama|Thriller
+3,MMR (lambda=0.50),10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Drama|Sci-Fi|War

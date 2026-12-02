@@ -1,0 +1,25 @@
+Model,Dimension,Group,Users,NDCG@10
+User-kNN,User activity,Low activity,419,0.22920781370592608
+User-kNN,User activity,High activity,769,0.2274156887587768
+User-kNN,Item popularity,Popular items,1178,0.230898554752292
+User-kNN,Item popularity,Long-tail items,730,0.0
+MF-SGD,User activity,Low activity,419,0.1072668018267974
+MF-SGD,User activity,High activity,769,0.08016187153530221
+MF-SGD,Item popularity,Popular items,1178,0.0907666841260043
+MF-SGD,Item popularity,Long-tail items,730,0.0
+Content,User activity,Low activity,419,0.10813659086678344
+Content,User activity,High activity,769,0.07221812091130224
+Content,Item popularity,Popular items,1178,0.08564157407573815
+Content,Item popularity,Long-tail items,730,0.0010493737238674464
+Popular-All,User activity,Low activity,419,0.2283091274049961
+Popular-All,User activity,High activity,769,0.19546017171077626
+Popular-All,Item popularity,Popular items,1178,0.2092781573965703
+Popular-All,Item popularity,Long-tail items,730,0.0
+Popular-Positive,User activity,Low activity,419,0.24030211744005872
+Popular-Positive,User activity,High activity,769,0.20604122072352404
+Popular-Positive,Item popularity,Popular items,1178,0.22063310374214892
+Popular-Positive,Item popularity,Long-tail items,730,0.0
+Item-kNN,User activity,Low activity,419,0.24140919677633974
+Item-kNN,User activity,High activity,769,0.23059037794908152
+Item-kNN,Item popularity,Popular items,1178,0.23697314919428744
+Item-kNN,Item popularity,Long-tail items,730,0.0008311190307943862
