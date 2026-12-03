@@ -28,7 +28,7 @@ The project was tested successfully using Python 3.14. All experiments were run 
 Create a virtual environment and install the dependencies from requirements.txt:
 ```
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
