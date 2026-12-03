@@ -26,10 +26,11 @@ The project was tested successfully using Python 3.14. All experiments were run 
 ---------------------------------------------------------------------------
 
 Create a virtual environment and install the dependencies from requirements.txt:
-
+```
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
 
 **4. Dataset Configuration**
 ---------------------------------------------------------------------------
